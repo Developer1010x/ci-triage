@@ -1,0 +1,943 @@
+{
+ "split": "heldout",
+ "input": "excerpts",
+ "labels": "provisional",
+ "jobs": 176,
+ "repositories": 41,
+ "strata": {
+  "recent": 122,
+  "rerun": 54
+ },
+ "label_counts": {
+  "infrastructure": 15,
+  "code": 122,
+  "unknown": 39
+ },
+ "rules": {
+  "confusion": {
+   "infrastructure": {
+    "infrastructure": 12,
+    "code": 2,
+    "unknown": 1
+   },
+   "code": {
+    "infrastructure": 1,
+    "code": 72,
+    "unknown": 49
+   },
+   "unknown": {
+    "infrastructure": 0,
+    "code": 2,
+    "unknown": 37
+   }
+  },
+  "infrastructure_precision": {
+   "hits": 12,
+   "n": 13,
+   "value": 0.9230769230769231,
+   "low": 0.6668546607175265,
+   "high": 0.9862899336203037
+  },
+  "infrastructure_recall": {
+   "hits": 12,
+   "n": 15,
+   "value": 0.8,
+   "low": 0.5481406466534955,
+   "high": 0.9295257935638959
+  },
+  "code_precision": {
+   "hits": 72,
+   "n": 76,
+   "value": 0.9473684210526315,
+   "low": 0.8723414339669251,
+   "high": 0.979344904984198
+  },
+  "code_recall": {
+   "hits": 72,
+   "n": 122,
+   "value": 0.5901639344262295,
+   "low": 0.5014392708932518,
+   "high": 0.6733836811353302
+  },
+  "code_called_infrastructure": {
+   "hits": 1,
+   "n": 122,
+   "value": 0.00819672131147541,
+   "low": 0.0014483536709422769,
+   "high": 0.04497190799133792
+  },
+  "unknown_rate": {
+   "hits": 87,
+   "n": 176,
+   "value": 0.4943181818181818,
+   "low": 0.42136712066567095,
+   "high": 0.567511981833417
+  }
+ },
+ "repo_bootstrap_95": {
+  "infrastructure_precision": [
+   0.75,
+   1.0
+  ],
+  "infrastructure_recall": [
+   0.5555555555555556,
+   1.0
+  ],
+  "code_called_infrastructure": [
+   0.0,
+   0.02631578947368421
+  ]
+ },
+ "baseline_whole_log": {
+  "confusion": {
+   "infrastructure": {
+    "infrastructure": 9,
+    "code": 6,
+    "unknown": 0
+   },
+   "code": {
+    "infrastructure": 22,
+    "code": 100,
+    "unknown": 0
+   },
+   "unknown": {
+    "infrastructure": 5,
+    "code": 34,
+    "unknown": 0
+   }
+  },
+  "infrastructure_precision": {
+   "hits": 9,
+   "n": 36,
+   "value": 0.25,
+   "low": 0.13750323839225387,
+   "high": 0.41070767683203424
+  },
+  "infrastructure_recall": {
+   "hits": 9,
+   "n": 15,
+   "value": 0.6,
+   "low": 0.357464427565077,
+   "high": 0.8017577191740534
+  },
+  "code_precision": {
+   "hits": 100,
+   "n": 140,
+   "value": 0.7142857142857143,
+   "low": 0.6345141722154733,
+   "high": 0.7826113325063874
+  },
+  "code_recall": {
+   "hits": 100,
+   "n": 122,
+   "value": 0.819672131147541,
+   "low": 0.7420351456355421,
+   "high": 0.8777916842839759
+  },
+  "code_called_infrastructure": {
+   "hits": 22,
+   "n": 122,
+   "value": 0.18032786885245902,
+   "low": 0.12220831571602409,
+   "high": 0.25796485436445804
+  },
+  "unknown_rate": {
+   "hits": 0,
+   "n": 176,
+   "value": 0.0,
+   "low": 1.734723475976807e-18,
+   "high": 0.021361019919751596
+  }
+ },
+ "baseline_near_failure": {
+  "confusion": {
+   "infrastructure": {
+    "infrastructure": 9,
+    "code": 6,
+    "unknown": 0
+   },
+   "code": {
+    "infrastructure": 22,
+    "code": 100,
+    "unknown": 0
+   },
+   "unknown": {
+    "infrastructure": 5,
+    "code": 34,
+    "unknown": 0
+   }
+  },
+  "infrastructure_precision": {
+   "hits": 9,
+   "n": 36,
+   "value": 0.25,
+   "low": 0.13750323839225387,
+   "high": 0.41070767683203424
+  },
+  "infrastructure_recall": {
+   "hits": 9,
+   "n": 15,
+   "value": 0.6,
+   "low": 0.357464427565077,
+   "high": 0.8017577191740534
+  },
+  "code_precision": {
+   "hits": 100,
+   "n": 140,
+   "value": 0.7142857142857143,
+   "low": 0.6345141722154733,
+   "high": 0.7826113325063874
+  },
+  "code_recall": {
+   "hits": 100,
+   "n": 122,
+   "value": 0.819672131147541,
+   "low": 0.7420351456355421,
+   "high": 0.8777916842839759
+  },
+  "code_called_infrastructure": {
+   "hits": 22,
+   "n": 122,
+   "value": 0.18032786885245902,
+   "low": 0.12220831571602409,
+   "high": 0.25796485436445804
+  },
+  "unknown_rate": {
+   "hits": 0,
+   "n": 176,
+   "value": 0.0,
+   "low": 1.734723475976807e-18,
+   "high": 0.021361019919751596
+  }
+ },
+ "rerun_evidence": {
+  "label=code rerun=ambiguous": 2,
+  "label=code rerun=failure": 16,
+  "label=code rerun=success": 16,
+  "label=infrastructure rerun=ambiguous": 2,
+  "label=infrastructure rerun=success": 4,
+  "label=unknown rerun=ambiguous": 1,
+  "label=unknown rerun=failure": 8,
+  "label=unknown rerun=success": 5,
+  "verdict=code rerun=ambiguous": 1,
+  "verdict=code rerun=failure": 10,
+  "verdict=code rerun=success": 15,
+  "verdict=infrastructure rerun=ambiguous": 2,
+  "verdict=infrastructure rerun=success": 3,
+  "verdict=unknown rerun=ambiguous": 2,
+  "verdict=unknown rerun=failure": 14,
+  "verdict=unknown rerun=success": 7
+ },
+ "hashes": {
+  "engine.py": "43f5532d190c03ebbc7b29c81d3d04e4d31c67c6ca42e54159cce7dbe9b4d81b",
+  "rules.py": "7099e90fe963397247f0aa19f2d5157232841f44e1df4d8011b9dcbcb0145f16",
+  "logs.py": "e0697539d9802e7e1714d23c481e54d5b0e4bb0d0d3bb72d89c079a400cde15d",
+  "sanitize.py": "4be0402e43c95a333d7480e14517c52c7e85747f0c08be8d4b7e1b3456650ef6"
+ },
+ "predictions": {
+  "157384666358": [
+   "infrastructure",
+   "INFRA-HTTP-5XX"
+  ],
+  "157557972477": [
+   "unknown",
+   null
+  ],
+  "157576602883": [
+   "unknown",
+   null
+  ],
+  "157619842335": [
+   "unknown",
+   null
+  ],
+  "156428343893": [
+   "unknown",
+   null
+  ],
+  "156949131418": [
+   "unknown",
+   null
+  ],
+  "157049500515": [
+   "unknown",
+   null
+  ],
+  "153739054485": [
+   "unknown",
+   null
+  ],
+  "154103882824": [
+   "unknown",
+   null
+  ],
+  "157087011823": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "157281341193": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "157394071060": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157419198327": [
+   "unknown",
+   null
+  ],
+  "157459317917": [
+   "unknown",
+   null
+  ],
+  "157508458138": [
+   "unknown",
+   null
+  ],
+  "157611610177": [
+   "unknown",
+   null
+  ],
+  "156446601677": [
+   "infrastructure",
+   "INFRA-CANCELLED"
+  ],
+  "157441178637": [
+   "code",
+   "CODE-FILE-MISSING"
+  ],
+  "157453898744": [
+   "unknown",
+   null
+  ],
+  "157500059133": [
+   "code",
+   "CODE-TEST"
+  ],
+  "148627820002": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "150020475961": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "152593275996": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "155420714780": [
+   "infrastructure",
+   "INFRA-NET-CONNECTION"
+  ],
+  "156757626587": [
+   "unknown",
+   null
+  ],
+  "157157807331": [
+   "unknown",
+   null
+  ],
+  "155488035622": [
+   "unknown",
+   null
+  ],
+  "157000369628": [
+   "unknown",
+   null
+  ],
+  "157437814043": [
+   "unknown",
+   null
+  ],
+  "157534028818": [
+   "unknown",
+   null
+  ],
+  "157285900144": [
+   "unknown",
+   null
+  ],
+  "157323750716": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "157329239652": [
+   "unknown",
+   null
+  ],
+  "106453410409": [
+   "unknown",
+   null
+  ],
+  "106782488940": [
+   "unknown",
+   null
+  ],
+  "106890344351": [
+   "unknown",
+   null
+  ],
+  "112027783090": [
+   "unknown",
+   null
+  ],
+  "112027840690": [
+   "unknown",
+   null
+  ],
+  "148056161688": [
+   "code",
+   "CODE-FILE-MISSING"
+  ],
+  "149376562871": [
+   "unknown",
+   null
+  ],
+  "157381708593": [
+   "unknown",
+   null
+  ],
+  "157381709528": [
+   "unknown",
+   null
+  ],
+  "157474116653": [
+   "unknown",
+   null
+  ],
+  "157486406515": [
+   "unknown",
+   null
+  ],
+  "157506794866": [
+   "unknown",
+   null
+  ],
+  "137586886348": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "147562224461": [
+   "unknown",
+   null
+  ],
+  "147714898473": [
+   "unknown",
+   null
+  ],
+  "151466238003": [
+   "infrastructure",
+   "INFRA-NET-CONNECTION"
+  ],
+  "152688406986": [
+   "unknown",
+   null
+  ],
+  "153545178924": [
+   "code",
+   "CODE-TEST"
+  ],
+  "156008515210": [
+   "unknown",
+   null
+  ],
+  "156204249442": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157304386538": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157550800656": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "157565191093": [
+   "unknown",
+   null
+  ],
+  "155421532374": [
+   "infrastructure",
+   "INFRA-NET-CONNECTION"
+  ],
+  "156927095321": [
+   "unknown",
+   null
+  ],
+  "157089384022": [
+   "unknown",
+   null
+  ],
+  "156122440754": [
+   "code",
+   "CODE-CRASH"
+  ],
+  "156661661021": [
+   "unknown",
+   null
+  ],
+  "156792507457": [
+   "code",
+   "CODE-LINT"
+  ],
+  "157339521471": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157340001416": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157369502086": [
+   "unknown",
+   null
+  ],
+  "156191190600": [
+   "infrastructure",
+   "INFRA-HTTP-5XX"
+  ],
+  "157348608702": [
+   "unknown",
+   null
+  ],
+  "157629144401": [
+   "unknown",
+   null
+  ],
+  "139331753317": [
+   "unknown",
+   null
+  ],
+  "155765524206": [
+   "code",
+   "CODE-TEST"
+  ],
+  "155765574379": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157483624108": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157523360732": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157621473968": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157635572607": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "157635838829": [
+   "code",
+   "CODE-FILE-MISSING"
+  ],
+  "157638227529": [
+   "unknown",
+   null
+  ],
+  "142215605197": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "142614295185": [
+   "code",
+   "CODE-PR-POLICY"
+  ],
+  "143471180712": [
+   "code",
+   "CODE-PR-POLICY"
+  ],
+  "146205527982": [
+   "code",
+   "CODE-TEST"
+  ],
+  "146210549153": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157132463840": [
+   "unknown",
+   null
+  ],
+  "157132572280": [
+   "unknown",
+   null
+  ],
+  "157406533826": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157293450412": [
+   "unknown",
+   null
+  ],
+  "157456680003": [
+   "unknown",
+   null
+  ],
+  "157626774293": [
+   "unknown",
+   null
+  ],
+  "149342338160": [
+   "unknown",
+   null
+  ],
+  "156865121974": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "156865544057": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "151786758904": [
+   "unknown",
+   null
+  ],
+  "157187634097": [
+   "unknown",
+   null
+  ],
+  "157187634505": [
+   "unknown",
+   null
+  ],
+  "157285594895": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157321442196": [
+   "code",
+   "CODE-TEST"
+  ],
+  "149509022155": [
+   "unknown",
+   null
+  ],
+  "149544567567": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "153030986179": [
+   "infrastructure",
+   "INFRA-NET-TIMEOUT"
+  ],
+  "156021332186": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "156912077546": [
+   "unknown",
+   null
+  ],
+  "157149776939": [
+   "infrastructure",
+   "INFRA-HTTP-5XX"
+  ],
+  "157228161094": [
+   "infrastructure",
+   "INFRA-RUNNER-LOST"
+  ],
+  "157231118165": [
+   "unknown",
+   null
+  ],
+  "157350921953": [
+   "unknown",
+   null
+  ],
+  "157366641388": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "155499329198": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "156881223877": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "156886023462": [
+   "unknown",
+   null
+  ],
+  "157382269898": [
+   "unknown",
+   null
+  ],
+  "157446958871": [
+   "code",
+   "CODE-FILE-MISSING"
+  ],
+  "157547842661": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "154357612699": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "154357780382": [
+   "unknown",
+   null
+  ],
+  "154357785574": [
+   "unknown",
+   null
+  ],
+  "157014544782": [
+   "code",
+   "CODE-BUILD-TOOL"
+  ],
+  "157228765310": [
+   "unknown",
+   null
+  ],
+  "157525152824": [
+   "unknown",
+   null
+  ],
+  "156040333259": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157195654333": [
+   "unknown",
+   null
+  ],
+  "157300632716": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157301962488": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157503813656": [
+   "unknown",
+   null
+  ],
+  "157626457155": [
+   "unknown",
+   null
+  ],
+  "157399588157": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157502660401": [
+   "unknown",
+   null
+  ],
+  "157552615424": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "90744998426": [
+   "unknown",
+   null
+  ],
+  "103643345311": [
+   "unknown",
+   null
+  ],
+  "112832844965": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "157343216371": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157348427842": [
+   "unknown",
+   null
+  ],
+  "157461065897": [
+   "infrastructure",
+   "INFRA-RUNNER-LOST"
+  ],
+  "147285845584": [
+   "unknown",
+   null
+  ],
+  "153707886227": [
+   "unknown",
+   null
+  ],
+  "153918531558": [
+   "code",
+   "CODE-TEST"
+  ],
+  "131393792161": [
+   "code",
+   "CODE-CRASH"
+  ],
+  "142350721469": [
+   "code",
+   "CODE-TEST"
+  ],
+  "155489579223": [
+   "code",
+   "CODE-TEST"
+  ],
+  "155508079934": [
+   "unknown",
+   null
+  ],
+  "156307366122": [
+   "code",
+   "CODE-TEST"
+  ],
+  "156307366342": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "157285120010": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157308665475": [
+   "code",
+   "CODE-PR-POLICY"
+  ],
+  "157353322304": [
+   "unknown",
+   null
+  ],
+  "157631974064": [
+   "unknown",
+   null
+  ],
+  "157636259525": [
+   "infrastructure",
+   "INFRA-DNS"
+  ],
+  "157649976826": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "155813988087": [
+   "unknown",
+   null
+  ],
+  "157538010235": [
+   "code",
+   "CODE-FILE-MISSING"
+  ],
+  "157569470375": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157604513867": [
+   "unknown",
+   null
+  ],
+  "150094742255": [
+   "unknown",
+   null
+  ],
+  "155776423295": [
+   "infrastructure",
+   "INFRA-ACTION-DOWNLOAD"
+  ],
+  "155802422058": [
+   "code",
+   "CODE-TEST"
+  ],
+  "156353838407": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "156479727352": [
+   "infrastructure",
+   "INFRA-PACKAGE-MIRROR"
+  ],
+  "157315228772": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157225830606": [
+   "unknown",
+   null
+  ],
+  "157378638022": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157571614888": [
+   "unknown",
+   null
+  ],
+  "157604355641": [
+   "unknown",
+   null
+  ],
+  "157641842558": [
+   "unknown",
+   null
+  ],
+  "154004484191": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "157508372535": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157565866633": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "157566762387": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157591814976": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157616396344": [
+   "code",
+   "CODE-TEST"
+  ],
+  "157607839820": [
+   "unknown",
+   null
+  ],
+  "157609544954": [
+   "unknown",
+   null
+  ],
+  "157623586151": [
+   "unknown",
+   null
+  ],
+  "154929096070": [
+   "unknown",
+   null
+  ],
+  "154934653798": [
+   "code",
+   "CODE-DEPENDENCY-UPDATE"
+  ],
+  "157413349270": [
+   "code",
+   "CODE-COMPILE"
+  ],
+  "157413349760": [
+   "code",
+   "CODE-COMPILE"
+  ]
+ }
+}

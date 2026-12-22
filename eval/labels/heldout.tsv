@@ -1,0 +1,177 @@
+job_id	label	note
+157384666358	infrastructure	GitHub API answered 502 three times
+157557972477	code	test failure
+157576602883	unknown	the failing text does not say why
+157619842335	code	test failure
+156428343893	unknown	the failing text does not say why
+156949131418	unknown	summary job; the cause is in another job
+157049500515	code	test failure
+153739054485	code	test failure
+154103882824	code	test failure
+157087011823	code	build or compile error
+157281341193	code	Dependabot cannot resolve this dependency set
+157394071060	code	test failure
+157419198327	code	test failure
+157459317917	code	test failure
+157508458138	unknown	the failing text does not say why
+157611610177	unknown	summary job; the cause is in another job
+156446601677	infrastructure	runner shut down or lost
+157441178637	unknown	the failing text does not say why
+157453898744	code	lint, style or type error
+157500059133	code	test failure
+148627820002	code	no checksum committed for a tool version
+150020475961	code	test failure
+152593275996	code	test failure
+155420714780	infrastructure	could not connect to github.com
+156757626587	code	cherry-pick conflict
+157157807331	unknown	summary job; the cause is in another job
+155488035622	unknown	the failing text does not say why
+157000369628	unknown	OIDC token request failed; service or permission
+157437814043	unknown	summary job; the cause is in another job
+157534028818	code	lint, style or type error
+157285900144	unknown	an artifact or pull request was not found; the text does not say why
+157323750716	code	build or compile error
+157329239652	code	visual difference
+106453410409	unknown	the failing text does not say why
+106782488940	unknown	the failing text does not say why
+106890344351	unknown	the failing text does not say why
+112027783090	code	workflow configuration refused
+112027840690	code	workflow configuration refused
+148056161688	infrastructure	package download failed and the archive did not unpack
+149376562871	code	pull request policy check
+157381708593	unknown	an artifact or pull request was not found; the text does not say why
+157381709528	unknown	an artifact or pull request was not found; the text does not say why
+157474116653	code	pull request policy check
+157486406515	code	pull request policy check
+157506794866	code	lint, style or type error
+137586886348	code	Dependabot cannot resolve this dependency set
+147562224461	unknown	an artifact or pull request was not found; the text does not say why
+147714898473	code	image tag does not exist
+151466238003	infrastructure	connection reset during a download
+152688406986	unknown	summary job; the cause is in another job
+153545178924	code	test failure
+156008515210	unknown	summary job; the cause is in another job
+156204249442	code	test failure
+157304386538	code	test failure
+157550800656	code	lint, style or type error
+157565191093	unknown	summary job; the cause is in another job
+155421532374	infrastructure	could not connect to github.com
+156927095321	unknown	merge raced with another merge
+157089384022	code	lint, style or type error
+156122440754	code	test failure
+156661661021	code	pull request policy check
+156792507457	code	patch no longer applies cleanly
+157339521471	code	test failure
+157340001416	code	test failure
+157369502086	unknown	summary job; the cause is in another job
+156191190600	infrastructure	GitHub API unavailable
+157348608702	code	lint, style or type error
+157629144401	code	pull request policy check
+139331753317	unknown	the failing text does not say why
+155765524206	code	test failure
+155765574379	code	test failure
+157483624108	code	test failure
+157523360732	code	test failure
+157621473968	code	test failure
+157635572607	code	build or compile error
+157635838829	code	build or compile error
+157638227529	code	pull request policy check
+142215605197	code	lint, style or type error
+142614295185	code	pull request policy check
+143471180712	code	pull request policy check
+146205527982	code	test failure
+146210549153	code	test failure
+157132463840	code	build or compile error
+157132572280	unknown	the failing text does not say why
+157406533826	code	test failure
+157293450412	unknown	the failing text does not say why
+157456680003	unknown	the failing text does not say why
+157626774293	code	lint, style or type error
+149342338160	unknown	cloud prebuild deployment failed without a reason
+156865121974	code	Dependabot cannot resolve this dependency set
+156865544057	code	Dependabot cannot resolve this dependency set
+151786758904	code	lint, style or type error
+157187634097	code	dependency requirements conflict
+157187634505	code	dependency requirements conflict
+157285594895	code	test failure
+157321442196	code	test failure
+149509022155	code	missing or expired credentials
+149544567567	code	Dependabot cannot resolve this dependency set
+153030986179	infrastructure	package registry read timed out
+156021332186	code	test failure
+156912077546	unknown	summary job; the cause is in another job
+157149776939	infrastructure	GitHub API unavailable
+157228161094	infrastructure	runner shut down or lost
+157231118165	code	test failure
+157350921953	code	test failure
+157366641388	code	Dependabot cannot resolve this dependency set
+155499329198	code	test failure
+156881223877	code	test failure
+156886023462	unknown	the failing text does not say why
+157382269898	code	pull request policy check
+157446958871	unknown	service rejected its own request with 401
+157547842661	code	test failure
+154357612699	code	dependency verification failed
+154357780382	unknown	result comes from an external Jenkins job
+154357785574	unknown	result comes from an external Jenkins job
+157014544782	code	dependency verification failed
+157228765310	code	workflow configuration refused
+157525152824	unknown	summary job; the cause is in another job
+156040333259	code	test failure
+157195654333	code	test failure
+157300632716	code	test failure
+157301962488	code	test failure
+157503813656	code	cherry-pick conflict
+157626457155	infrastructure	docker daemon was not running on the runner
+157399588157	code	test failure
+157502660401	code	lint, style or type error
+157552615424	code	build or compile error
+90744998426	code	workflow configuration refused
+103643345311	unknown	the failing text does not say why
+112832844965	code	lint, style or type error
+157343216371	code	test failure
+157348427842	code	lint, style or type error
+157461065897	infrastructure	runner shut down or lost
+147285845584	code	missing or expired credentials
+153707886227	code	test failure
+153918531558	code	test failure
+131393792161	code	missing or expired credentials
+142350721469	code	test failure
+155489579223	infrastructure	test failed because a fetch from github.com failed
+155508079934	unknown	summary job; the cause is in another job
+156307366122	code	test failure
+156307366342	code	build or compile error
+157285120010	code	test failure
+157308665475	code	lint, style or type error
+157353322304	code	missing or expired credentials
+157631974064	code	test failure
+157636259525	code	lint, style or type error
+157649976826	code	lint, style or type error
+155813988087	code	test failure
+157538010235	code	test failure
+157569470375	code	test failure
+157604513867	code	lint, style or type error
+150094742255	code	dependency advisory check failed
+155776423295	infrastructure	action download timed out
+155802422058	code	test failure
+156353838407	code	build or compile error
+156479727352	infrastructure	package mirror refused an anonymous download
+157315228772	code	test failure
+157225830606	unknown	summary job; the cause is in another job
+157378638022	code	test failure
+157571614888	code	test failure
+157604355641	code	test failure
+157641842558	unknown	summary job; the cause is in another job
+154004484191	code	Dependabot cannot resolve this dependency set
+157508372535	code	test failure
+157565866633	code	test failure
+157566762387	code	test failure
+157591814976	code	test failure
+157616396344	code	test failure
+157607839820	code	pull request policy check
+157609544954	code	pull request policy check
+157623586151	unknown	summary job; the cause is in another job
+154929096070	unknown	package version was already published
+154934653798	code	Dependabot cannot resolve this dependency set
+157413349270	code	build or compile error
+157413349760	code	build or compile error

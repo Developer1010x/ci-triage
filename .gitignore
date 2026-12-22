@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+.env
+.env.*
+.DS_Store
+# Full job logs fetched by eval/collect.py. Only short redacted excerpts are committed.
+eval/raw/

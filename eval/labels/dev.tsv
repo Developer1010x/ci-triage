@@ -1,0 +1,157 @@
+job_id	label	note
+149990098494	infrastructure	HTTP 500 from the transparency log
+156062790761	code	pull request edits generated files
+156421108123	infrastructure	GitHub API answered with a server error
+157156548157	unknown	online test got a wrong answer from an outside service; test or service
+157200081766	unknown	online test got a wrong answer from an outside service; test or service
+157415930026	code	test failure
+157427974862	code	compile error
+157449532809	code	compile error
+157571199965	code	script limit too low for the data
+155930316853	code	script asked for something that is not there (404)
+156968809793	unknown	agent step stopped without a clear cause
+157064201672	unknown	summary job; the cause is in another job
+157152048529	infrastructure	service unavailable
+157232564530	infrastructure	token service answered 502
+157309948764	code	API rejected the request (422)
+155816959578	code	Dependabot cannot resolve this dependency set
+156214870460	code	type or lint error
+156214871011	code	compile error
+157209737729	infrastructure	connection to the build machine timed out
+156831418026	code	expected file was not produced
+157525175625	unknown	summary job; the cause is in another job
+157553724711	unknown	summary job; the cause is in another job
+157580494697	code	type or lint error
+157613218353	unknown	the failing text does not say why
+157643368008	unknown	summary job; the cause is in another job
+155928562223	unknown	the failing text does not say why
+155995011266	code	test failure
+156442882441	infrastructure	link checker request timed out
+156463051504	code	test failure
+156506577403	code	test failure
+157403429801	code	test failure
+157530004186	unknown	the failing text does not say why
+157582730964	code	tests ran past their own time limit
+157588004564	code	tests ran past their own time limit
+157588297114	code	test failure
+155848321827	code	test failure
+157476464222	code	missing file in the repository
+157552592130	code	test failure
+155741296363	infrastructure	runner shut down or lost
+156809953191	code	test failure
+157114082600	code	test failure
+157452579555	code	test failure
+157594642581	unknown	summary job; the cause is in another job
+157620759542	code	Dependabot cannot resolve this dependency set
+157632927937	code	script refuses this configuration
+157639056615	code	test failure
+157645347906	unknown	the failing text does not say why
+156614718606	code	type checker timed out on the code
+156614944681	code	type checker timed out on the code
+156619052490	unknown	required cache entry missing
+157224706029	code	missing dependency
+157248230834	code	type or lint error
+157396162432	code	Dependabot cannot resolve this dependency set
+154376138834	code	type or lint error
+155077591922	unknown	summary job; the cause is in another job
+156597749769	unknown	summary job; the cause is in another job
+157586398437	code	test failure
+157586670478	code	test failure
+157596912472	code	test failure
+153693682912	infrastructure	package registry rate limit
+156724023896	infrastructure	package registry rate limit
+156873450799	infrastructure	package registry rate limit
+157353483867	code	API compatibility check failed
+157362523534	code	API compatibility check failed
+157485730489	code	compile error
+146227274969	unknown	Dependabot failed without a clear cause
+152477809376	code	missing dependency
+152691915561	code	missing dependency
+157386477573	unknown	the failing text does not say why
+157390385763	code	type or lint error
+157570977830	code	test failure
+157609456443	code	build step failed on project content
+157610427743	unknown	summary job; the cause is in another job
+157610820207	unknown	summary job; the cause is in another job
+151107055228	code	test failure
+157153618037	code	test failure
+157226378578	unknown	no tests ran
+157287917451	code	missing dependency
+153956134286	code	type or lint error
+155434196652	infrastructure	download timed out
+156839987701	code	build step failed on project content
+157345678091	unknown	the failing text does not say why
+157371896535	code	pull request policy check
+157394605915	code	build step failed on project content
+155576822254	code	test failure
+157040600200	infrastructure	package mirror refused an anonymous download
+157410760150	code	generated files are out of date
+157567385109	code	pull request policy check
+157569445589	code	test failure
+157573049305	code	test failure
+156905240298	infrastructure	action download rate limited
+157535163577	code	test failure
+157535164286	code	test failure
+157578543365	infrastructure	DNS failure during upload
+157614848505	infrastructure	package download stalled until the step timed out
+157273315912	code	test failure
+157277193484	unknown	summary job; the cause is in another job
+157503986077	code	runtime crash in the tests
+157535531312	unknown	push lost a race with another push
+157568743498	code	generated files are out of date
+157592891044	code	runtime crash in the tests
+157556280994	code	visual test failure
+157595455216	unknown	outside site refuses the link checker
+157598962990	code	type or lint error
+152460008952	code	pull request policy check
+156819523197	code	test failure
+156861881897	code	test failure
+157389842169	code	test failure
+156789357644	code	pull request policy check
+156811068445	unknown	summary job; the cause is in another job
+157540745226	code	test failure
+157583121797	code	test failure
+157633833509	code	test failure
+157204944531	unknown	the failing text does not say why
+157547042886	code	test failure
+157603744531	code	pull request policy check
+157490859426	infrastructure	action download rate limited
+157503161031	code	type or lint error
+157603370477	infrastructure	action download rate limited
+157603839844	code	type or lint error
+157626023709	infrastructure	action download rate limited
+157626740367	infrastructure	action download rate limited
+154551168628	code	test failure
+155104014180	code	test failure
+156842295835	infrastructure	runner shut down or lost
+157303857534	code	crash in the project tool
+157499430919	code	test failure
+157638390609	unknown	the failing text does not say why
+153772210523	unknown	registry rejected the login; credentials or service
+153775765241	unknown	the failing text does not say why
+155352912794	code	build step failed on project content
+155375884255	code	build step failed on project content
+155424587244	infrastructure	could not connect to github.com
+152287891606	code	crash in the project tool
+157395634023	code	Dependabot cannot resolve this dependency set
+157395637901	code	missing credentials or permission
+157258376846	code	test failure
+157302132478	code	test failure
+157302158126	code	test failure
+154364121469	unknown	the failing text does not say why
+154535923972	code	missing credentials or permission
+154535943784	code	missing credentials or permission
+156704043416	code	test failure
+156775792511	code	test failure
+156856615692	code	documentation build error
+154734406865	code	generated files are out of date
+155597501164	code	Dependabot cannot resolve this dependency set
+156082972080	code	Dependabot cannot resolve this dependency set
+157613967619	code	known vulnerability in a dependency
+155209368739	code	test failure
+157477287457	code	test failure
+157593956242	code	test failure
+157179337901	code	test failure
+157335218042	code	test failure
+157519322432	code	test failure
+157623327708	code	test failure

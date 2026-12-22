@@ -1,0 +1,19 @@
+# Copy to .github/workflows/triage.yml in the repository you want to watch.
+name: triage
+
+on:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
+
+permissions:
+  actions: read # change to write only if you also set rerun: "true"
+  checks: read
+
+jobs:
+  triage:
+    if: github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Developer1010x/ci-triage@<commit-sha>

@@ -1,0 +1,37 @@
+name: ci-triage
+description: Say whether a failed run failed because of the code or the infrastructure, in the job summary.
+
+inputs:
+  run-id:
+    description: The workflow run to look at. Defaults to the run that triggered a workflow_run event.
+    default: ${{ github.event.workflow_run.id }}
+  repository:
+    description: owner/repo of that run.
+    default: ${{ github.repository }}
+  token:
+    description: Token with actions read and checks read. Re-running also needs actions write.
+    default: ${{ github.token }}
+  rerun:
+    description: Set to "true" to re-run the failed jobs when every one of them hit transient infrastructure.
+    default: "false"
+  max-attempts:
+    description: Never re-run at or beyond this attempt number (1 to 5).
+    default: "2"
+
+runs:
+  using: composite
+  steps:
+    # Inputs reach the script as environment variables, never by substitution into its text.
+    - name: Triage the failed jobs
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        TRIAGE_REPO: ${{ inputs.repository }}
+        TRIAGE_RUN: ${{ inputs.run-id }}
+        TRIAGE_RERUN: ${{ inputs.rerun }}
+        TRIAGE_MAX: ${{ inputs.max-attempts }}
+        PYTHONPATH: ${{ github.action_path }}/src
+      run: |
+        args=(--format markdown --max-attempts "$TRIAGE_MAX")
+        if [ "$TRIAGE_RERUN" = "true" ]; then args+=(--rerun); fi
+        python3 -P -m ci_triage run "${args[@]}" -- "$TRIAGE_REPO" "$TRIAGE_RUN" >> "$GITHUB_STEP_SUMMARY"
